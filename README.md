@@ -2,6 +2,8 @@
 
 Generative AI is moving fast, and this repository is a comprehensive hub for generative AI research, courses, interview materials, notebooks, and more. Everything is now organized around one question: what do you want to do?
 
+**Languages:** [English](README.md) | [العربية](README.ar.md)
+
 <a href="https://trendshift.io/repositories/7663?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-7663" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/7663/daily" alt="aishwaryanr%2Fawesome-generative-ai-guide | Trendshift" width="250" height="55"/></a> <a href="https://trendshift.io/repositories/7663?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-7663" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/7663" alt="aishwaryanr%2Fawesome-generative-ai-guide | Trendshift" width="250" height="55"/></a>
 
 ---
